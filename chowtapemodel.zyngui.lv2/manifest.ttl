@@ -1,0 +1,10 @@
+@prefix ui:     <http://lv2plug.in/ns/extensions/ui#> .
+@prefix zyngui: <http://zynthian.org/ns/lv2/zyngui#> .
+
+<https://github.com/jatinchowdhury18/AnalogTapeModel> ui:ui <http://zynthian.org/plugins/zyngui/user/chowtapemodel#chowtapemodel> .
+
+<http://zynthian.org/plugins/zyngui/user/chowtapemodel#chowtapemodel>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_chowtapemodel.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_chowtapemodel.html> .
